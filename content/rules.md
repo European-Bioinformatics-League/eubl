@@ -40,7 +40,7 @@ Teams from outside Europe are eligible to participate in the first two rounds of
 
 Due to logistical and funding constraints, participation in the in-person final round is restricted to European teams. The highest-scoring eligible European teams will qualify for the final round.
 
-A team is European if both of its members are enrolled at higher-education institutions located in geographic Europe.
+A team is European if both of its members are enrolled at higher-education institutions located in geographic Europe. In case of doubt, the organising committee decides.
 
 ## 4. Registration
 
