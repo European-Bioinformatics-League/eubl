@@ -10,7 +10,11 @@ No. Teams have exactly two members, who compete together in every round.
 
 ## Do both team members have to study at the same institution, or in the same country?
 
-No. Members may come from different institutions and different countries.
+No. Members may come from different institutions and different countries. To qualify for the final, however, both must be enrolled at institutions in geographic Europe.
+
+## Can teams from outside Europe take part?
+
+Yes, in the first two rounds. Every team that completes the second round and obtains a ranking receives an official EUBL certificate. For logistical and funding reasons, the in-person final is open only to European teams, that is, teams whose two members are both enrolled at higher-education institutions in geographic Europe. See [section 3.1 of the rules](/rules/#31-teams-from-outside-europe).
 
 ## I am a biologist and have never programmed. Is the competition for me?
 

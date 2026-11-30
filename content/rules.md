@@ -32,7 +32,15 @@ Teams are not admitted if any member, at the time of registration:
 - holds a doctoral degree completed more than two years before registration; or
 - has more than four years of professional experience in bioinformatics or a related field, in a public or private institution.
 
-Whether eligibility is restricted to students at European institutions is *to be confirmed*.
+### 3.1 Teams from outside Europe
+
+The European Bioinformatics League (EUBL) welcomes teams from all over the world, encouraging international participation, scientific exchange, and collaboration in bioinformatics.
+
+Teams from outside Europe are eligible to participate in the first two rounds of the competition. All teams that successfully complete the second round and obtain a ranking will receive an official EUBL certificate recognising their achievement and ranking.
+
+Due to logistical and funding constraints, participation in the in-person final round is restricted to European teams. The highest-scoring eligible European teams will qualify for the final round.
+
+A team is European if both of its members are enrolled at higher-education institutions located in geographic Europe.
 
 ## 4. Registration
 
@@ -56,7 +64,8 @@ The dates of each round and the selection criteria may change; any change is ann
 - It consists of computational biology challenges. Each challenge yields a flag, which teams submit on the platform.
 - The score of each challenge is stated in its instructions. The scoring scheme (fixed or decreasing with the number of solves) is *to be confirmed*.
 - Ties are broken by the time of the last valid submission.
-- Scores are published within seven days of the end of the round. The best-ranked teams qualify for the final; their number is *to be confirmed*.
+- Scores are published within seven days of the end of the round. The best-ranked eligible European teams (see section 3.1) qualify for the final; their number is *to be confirmed*.
+- Every team that completes the round and obtains a ranking receives an official EUBL certificate recognising its achievement and ranking.
 
 ### 5.3 Third round: hackathon
 
