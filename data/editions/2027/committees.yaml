@@ -115,3 +115,10 @@ scientific:
 
   - name: "Salvador Capella-Gutierrez"
     affiliation: "Barcelona Supercomputing Center, Spain"
+
+  - name: "Sebastian Deorowicz"
+    affiliation: "Silesian University of Technology, Poland"
+
+  # North America
+  - name: "Gabriel Renaud"
+    affiliation: "Université Laval, Canada"
