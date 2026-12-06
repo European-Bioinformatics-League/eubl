@@ -70,6 +70,11 @@ scientific:
   - name: "Vítor J. Sá"
     affiliation: "Technical University of Porto, Portugal"
 
+  - name: "André Lamúrias"
+    affiliation: "NOVA School of Science and Technology, Portugal"
+  - name: "João Guimarães"
+    affiliation: "Faculty of Medicine, University of Lisbon, Portugal"
+
   # Rest of Europe
   - name: "Anália Lourenço"
     affiliation: "University of Vigo, Spain"
