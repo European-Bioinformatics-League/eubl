@@ -126,6 +126,12 @@ scientific:
 
   - name: "Weihong Qi"
     affiliation: "Functional Genomics Center Zurich, Switzerland"
+  
+  - name: "Pierre Peterlongo"
+    affiliation: "Inria, University of Rennes, France"
+  
+  - name: "Rayan Chikhi"
+    affiliation: "Institut Pasteur, France"
 
   # North America
   - name: "Gabriel Renaud"
