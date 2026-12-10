@@ -75,6 +75,9 @@ scientific:
   - name: "João Guimarães"
     affiliation: "Faculty of Medicine, University of Lisbon, Portugal"
 
+  - name: "Tiago Paixão"
+    affiliation: "Gulbenkian Institute for Molecular Medicine, Portugal"
+
   # Rest of Europe
   - name: "Anália Lourenço"
     affiliation: "University of Vigo, Spain"
