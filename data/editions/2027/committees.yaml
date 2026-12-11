@@ -72,11 +72,15 @@ scientific:
 
   - name: "André Lamúrias"
     affiliation: "NOVA School of Science and Technology, Portugal"
+
   - name: "João Guimarães"
     affiliation: "Faculty of Medicine, University of Lisbon, Portugal"
 
   - name: "Tiago Paixão"
     affiliation: "Gulbenkian Institute for Molecular Medicine, Portugal"
+  
+  - name: "David Moi"
+    affiliation: "University of Minho (CEB), Portugal"
 
   # Rest of Europe
   - name: "Anália Lourenço"
